@@ -1,0 +1,272 @@
+[
+  {
+    "id": "q1",
+    "question": "A user forgets their 4-digit ATM PIN and tries '0000', then '1234', and then '9999' based on common patterns until the ATM locks them out. Which problem-solving strategy were they primarily utilizing?",
+    "a": "The trial and error strategy.",
+    "b": "A heuristic strategy.",
+    "c": "Means-ends analysis.",
+    "d": "The backtracking strategy.",
+    "correct": "a"
+  },
+  {
+    "id": "q2",
+    "question": "A driver navigating through a busy city avoids the main highway because experience suggests it is always jammed at 5 PM, opting instead for a known side road. Which strategy is this?",
+    "a": "The trial and error strategy.",
+    "b": "Problem decomposition.",
+    "c": "A heuristic strategy.",
+    "d": "Root cause analysis.",
+    "correct": "c"
+  },
+  {
+    "id": "q3",
+    "question": "A student planning a large research project breaks it down into finding sources, reading, outlining, and drafting, tackling each step sequentially to reach the final paper. Which strategy is being applied?",
+    "a": "Lateral thinking.",
+    "b": "The brainstorming strategy.",
+    "c": "A decision matrix.",
+    "d": "Means-ends analysis.",
+    "correct": "d"
+  },
+  {
+    "id": "q4",
+    "question": "Before writing any code for a library management system, a developer interviews librarians to clarify what features are strictly necessary and what constraints exist. Which phase of the problem-solving process is this?",
+    "a": "Formulating a model.",
+    "b": "Understanding the problem.",
+    "c": "Developing an algorithm.",
+    "d": "Testing the program.",
+    "correct": "b"
+  },
+  {
+    "id": "q5",
+    "question": "After writing a program to calculate employee payroll, the programmer runs the code using a predefined set of inputs with known expected outputs to check for discrepancies. What is this step called?",
+    "a": "Evaluating the solution.",
+    "b": "Developing an algorithm.",
+    "c": "Testing the program.",
+    "d": "Formulating a model.",
+    "correct": "c"
+  },
+  {
+    "id": "q6",
+    "question": "A newly deployed software application is reviewed after one month to see if it actually improved workplace productivity as originally intended. Which phase does this represent?",
+    "a": "Testing the program.",
+    "b": "Understanding the problem.",
+    "c": "Formulating a model.",
+    "d": "Evaluating the solution.",
+    "correct": "d"
+  },
+  {
+    "id": "q7",
+    "question": "A developer writes a script in Python and runs it. The computer translates and executes the code line-by-line, showing an error midway through execution. What type of translator is being used?",
+    "a": "A compiler.",
+    "b": "An interpreter.",
+    "c": "An assembler.",
+    "d": "A linker.",
+    "correct": "b"
+  },
+  {
+    "id": "q8",
+    "question": "In a computer system, both the word processor application instructions and the text document being edited are stored in the same memory unit. This design is a characteristic of which architecture?",
+    "a": "Harvard architecture.",
+    "b": "Turing architecture.",
+    "c": "Von Neumann architecture.",
+    "d": "RISC architecture.",
+    "correct": "c"
+  },
+  {
+    "id": "q9",
+    "question": "A chef writes down a step-by-step recipe, including exact measurements and sequential actions, guaranteeing that anyone who follows it perfectly will bake a successful cake. What does this recipe represent?",
+    "a": "A heuristic.",
+    "b": "A simulation.",
+    "c": "A decision matrix.",
+    "d": "An algorithm.",
+    "correct": "d"
+  },
+  {
+    "id": "q10",
+    "question": "A team tasked with building a car decides to assign one group to the engine, another to the chassis, and a third to the electronics, before assembling them all. What is this approach?",
+    "a": "Problem decomposition.",
+    "b": "Means-ends analysis.",
+    "c": "Lateral thinking.",
+    "d": "Backtracking.",
+    "correct": "a"
+  },
+  {
+    "id": "q11",
+    "question": "While an algorithm guarantees a correct solution if followed precisely, a heuristic provides a 'good enough' solution based on rules of thumb. Which scenario best represents a heuristic?",
+    "a": "Following a GPS route step-by-step.",
+    "b": "Using the quadratic formula to find roots.",
+    "c": "Choosing the shortest supermarket checkout line by estimating cart fullness.",
+    "d": "Testing every possible 4-digit PIN.",
+    "correct": "c"
+  },
+  {
+    "id": "q12",
+    "question": "An engineer decides to use the mathematical equation $D = b^2 - 4ac$ to represent a quadratic equation's properties before writing any step-by-step instructions. Which phase of the problem-solving process is this?",
+    "a": "Formulating a model.",
+    "b": "Understanding the problem.",
+    "c": "Developing an algorithm.",
+    "d": "Testing the program.",
+    "correct": "a"
+  },
+  {
+    "id": "q13",
+    "question": "A family uses a grid to evaluate three different cars based on cost, safety, and fuel efficiency, assigning weights to each criterion to calculate a total score for each car. Which strategy is this?",
+    "a": "A SWOT analysis.",
+    "b": "Problem decomposition.",
+    "c": "Brainstorming.",
+    "d": "A decision matrix.",
+    "correct": "d"
+  },
+  {
+    "id": "q14",
+    "question": "A restaurant struggling with long customer wait times decides not to speed up the cooking process, but instead hires a local musician to entertain waiting guests. Which problem-solving strategy is demonstrated here?",
+    "a": "Means-ends analysis.",
+    "b": "Root cause analysis.",
+    "c": "Lateral thinking.",
+    "d": "Trial and error.",
+    "correct": "c"
+  },
+  {
+    "id": "q15",
+    "question": "A computer is processing a massive dataset. To ensure the CPU is not idle, the most frequently accessed data is placed in a small, fast memory situated between the RAM and the CPU. What is this memory?",
+    "a": "The cache memory.",
+    "b": "The magnetic tape.",
+    "c": "The ROM.",
+    "d": "The secondary memory.",
+    "correct": "a"
+  },
+  {
+    "id": "q16",
+    "question": "A programmer creates a flowchart detailing the logical flow of a login system, including conditional branches for invalid passwords, but hasn't written it in Python yet. What phase is this?",
+    "a": "Developing an algorithm.",
+    "b": "Formulating a model.",
+    "c": "Testing the program.",
+    "d": "Evaluating the solution.",
+    "correct": "a"
+  },
+  {
+    "id": "q17",
+    "question": "Instead of continually patching a recurring software bug, a development team investigates and discovers that a flawed core library is generating the issue, and they replace the library. Which strategy was used?",
+    "a": "Trial and error.",
+    "b": "Root cause analysis.",
+    "c": "Brainstorming.",
+    "d": "Simulation.",
+    "correct": "b"
+  },
+  {
+    "id": "q18",
+    "question": "During program execution, the processor identifies that an instruction is meant for addition by interpreting the opcode, and identifies the data to be added using the operand code. Which step of the instruction cycle is this?",
+    "a": "The fetch step.",
+    "b": "The execute step.",
+    "c": "The decode step.",
+    "d": "The store step.",
+    "correct": "c"
+  },
+  {
+    "id": "q19",
+    "question": "While solving a maze, a person reaches a dead end, retraces their steps back to the last intersection, and chooses a different path to continue moving forward. Which strategy is this?",
+    "a": "The heuristic strategy.",
+    "b": "Means-ends analysis.",
+    "c": "The backtracking strategy.",
+    "d": "Lateral thinking.",
+    "correct": "c"
+  },
+  {
+    "id": "q20",
+    "question": "While an arithmetic operation is being executed, the CPU needs to temporarily hold the address of the next instruction to be fetched from memory. Which specific component holds this address?",
+    "a": "The Instruction Register.",
+    "b": "The Program Counter.",
+    "c": "The Memory Address Register.",
+    "d": "The Accumulator.",
+    "correct": "b"
+  },
+  {
+    "id": "q21",
+    "question": "A software team needs to develop a complex web application. They define the final state (a deployed app) and the current state (no code), then set sub-goals like 'setup server', 'design database', and 'create frontend' to bridge the gap. What is this?",
+    "a": "Root cause analysis.",
+    "b": "Trial and error.",
+    "c": "A decision matrix.",
+    "d": "Means-ends analysis.",
+    "correct": "d"
+  },
+  {
+    "id": "q22",
+    "question": "A program correctly calculates the shortest delivery routes without crashing and passes all automated tests. However, the drivers refuse to use it because the interface is too confusing. In which phase did the failure become apparent?",
+    "a": "Testing the program.",
+    "b": "Formulating a model.",
+    "c": "Evaluating the solution.",
+    "d": "Developing an algorithm.",
+    "correct": "c"
+  },
+  {
+    "id": "q23",
+    "question": "A developer writes a low-level program using mnemonics like `ADD` and `SUB`. Another program must then convert this text into binary strings of 0s and 1s for the CPU to execute. What is the original code written in?",
+    "a": "A high-level language.",
+    "b": "A machine language.",
+    "c": "An assembly language.",
+    "d": "A scripting language.",
+    "correct": "c"
+  },
+  {
+    "id": "q24",
+    "question": "An urban planner uses computer software to model traffic flow through a proposed intersection design under various rush-hour conditions before any actual construction begins. Which problem-solving strategy is this?",
+    "a": "A decision matrix.",
+    "b": "Root cause analysis.",
+    "c": "A simulation strategy.",
+    "d": "Brainstorming.",
+    "correct": "c"
+  },
+  {
+    "id": "q25",
+    "question": "A data scientist decides that the relationship between housing prices and square footage in a specific neighborhood can be represented by a linear regression equation. This decision corresponds to which problem-solving phase?",
+    "a": "Formulating a model.",
+    "b": "Understanding the problem.",
+    "c": "Developing an algorithm.",
+    "d": "Evaluating the solution.",
+    "correct": "a"
+  },
+  {
+    "id": "q26",
+    "question": "During a meeting, team members rapidly shout out as many ideas as possible for a new marketing campaign without pausing to judge or evaluate the feasibility of any single idea. Which strategy is this?",
+    "a": "A SWOT analysis.",
+    "b": "Lateral thinking.",
+    "c": "Problem decomposition.",
+    "d": "The brainstorming strategy.",
+    "correct": "d"
+  },
+  {
+    "id": "q27",
+    "question": "A company needs to archive ten years of transaction records that will rarely be accessed but must be kept for legal compliance. They choose a sequential access medium with high capacity. Which device fits this?",
+    "a": "The cache memory.",
+    "b": "The optical disk.",
+    "c": "The magnetic tape.",
+    "d": "The ROM.",
+    "correct": "c"
+  },
+  {
+    "id": "q28",
+    "question": "A geometry problem asks for the area of a circle inscribed in a square of side 2a. A student begins by drawing the shape and identifying that the circle's radius must be exactly a. What phase is the student in?",
+    "a": "Understanding the problem.",
+    "b": "Formulating a model.",
+    "c": "Carrying out the plan.",
+    "d": "Looking back.",
+    "correct": "a"
+  },
+  {
+    "id": "q29",
+    "question": "At the start of the instruction execution cycle, the CPU retrieves an instruction from memory. Into which specific register is this freshly fetched instruction placed before it is decoded?",
+    "a": "The Memory Address Register.",
+    "b": "The Program Counter.",
+    "c": "The Instruction Register.",
+    "d": "The Accumulator.",
+    "correct": "c"
+  },
+  {
+    "id": "q30",
+    "question": "A tech startup considers launching a new product. They list their strong brand presence, lack of capital, growing market demand, and potential new competitors in a structured grid to make a decision. Which strategy is used?",
+    "a": "A SWOT analysis.",
+    "b": "A decision matrix.",
+    "c": "Means-ends analysis.",
+    "d": "Root cause analysis.",
+    "correct": "a"
+  }
+]
