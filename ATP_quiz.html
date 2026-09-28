@@ -229,18 +229,30 @@
         }
     }
 
-    // --- ANTI-CHEAT MECHANISM ---
-    document.addEventListener("visibilitychange", () => {
+ // --- UPGRADED ANTI-CHEAT MECHANISM ---
+    function triggerPenalty() {
         const quizActive = !document.getElementById('quiz-screen').classList.contains('hidden');
         
-        if (document.hidden && quizActive) {
+        if (quizActive) {
             clearInterval(timerInterval); 
             
             document.getElementById('final-message').innerText = 
-                "Violation Detected: You left the quiz window. Your test has been cancelled and your partial score of " + score + "/" + questions.length + " has been submitted.";
+                "Violation Detected: You left the quiz window or opened a screen overlay. Your test has been cancelled and your partial score of " + score + "/" + questions.length + " has been submitted.";
             
             finishQuiz();
         }
+    }
+
+    // Trap 1: Triggers if they minimize the browser or switch tabs
+    document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+            triggerPenalty();
+        }
+    });
+
+    // Trap 2: Triggers if an OS-level overlay (Google Lens, Assistant, or incoming call) steals focus
+    window.addEventListener("blur", () => {
+        triggerPenalty();
     });
 </script>
 
