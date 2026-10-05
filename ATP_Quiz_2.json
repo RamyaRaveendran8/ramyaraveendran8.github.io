@@ -1,0 +1,272 @@
+[
+  {
+    "id": "q1",
+    "question": "In a flowchart, which geometric shape is used to represent a decision box with a condition to test?",
+    "a": "Rectangle",
+    "b": "Parallelogram",
+    "c": "Diamond",
+    "d": "Flattened ellipse",
+    "correct": "c"
+  },
+  {
+    "id": "q2",
+    "question": "Which programming construct ensures that instructions are executed in the exact order they are listed without skipping any?",
+    "a": "Selection",
+    "b": "Sequence",
+    "c": "Repetition",
+    "d": "Decision",
+    "correct": "b"
+  },
+  {
+    "id": "q3",
+    "question": "What is the correct symbol for the Python shell prompt that indicates the interpreter is ready for statements?",
+    "a": ">>>",
+    "b": "###",
+    "c": "$$$",
+    "d": "//",
+    "correct": "a"
+  },
+  {
+    "id": "q4",
+    "question": "Which of the following is a valid variable name in Python according to the naming rules?",
+    "a": "1stvariable",
+    "b": "my-variable",
+    "c": "my_variable",
+    "d": "def",
+    "correct": "c"
+  },
+  {
+    "id": "q5",
+    "question": "Which of the following is a reserved keyword in Python and cannot be used as a variable name?",
+    "a": "count",
+    "b": "True",
+    "c": "PRINT",
+    "d": "integer",
+    "correct": "b"
+  },
+  {
+    "id": "q6",
+    "question": "In Python, which built-in function is used to determine the data type of a variable?",
+    "a": "type()",
+    "b": "datatype()",
+    "c": "find()",
+    "d": "class()",
+    "correct": "a"
+  },
+  {
+    "id": "q7",
+    "question": "Which arithmetic operator is used in Python to calculate the remainder of a division?",
+    "a": "/",
+    "b": "//",
+    "c": "%",
+    "d": "**",
+    "correct": "c"
+  },
+  {
+    "id": "q8",
+    "question": "How are multi-line strings denoted in Python?",
+    "a": "Enclosed in single quotes (' ')",
+    "b": "Enclosed in double quotes (\" \")",
+    "c": "Enclosed in triple quotes (\"\"\" \"\"\")",
+    "d": "Enclosed in parentheses (( ))",
+    "correct": "c"
+  },
+  {
+    "id": "q9",
+    "question": "What is the equivalent scientific notation for the floating-point number 0.003146?",
+    "a": "3.146e0",
+    "b": "3.146e2",
+    "c": "3.146e-1",
+    "d": "3.146e-3",
+    "correct": "d"
+  },
+  {
+    "id": "q10",
+    "question": "In a flowchart, what operation does a parallelogram denote?",
+    "a": "Start/End",
+    "b": "Input/Output operation",
+    "c": "Arithmetic calculation",
+    "d": "For loop",
+    "correct": "b"
+  },
+  {
+    "id": "q11",
+    "question": "Analyze the pseudocode snippet:\n1 if (x > 0)\n2 PRINT(x)\n3 else\n4 PRINT(-x)\nIf the input x is -15, what is the expected output?",
+    "a": "-15",
+    "b": "15",
+    "c": "0",
+    "d": "An error occurs",
+    "correct": "b"
+  },
+  {
+    "id": "q12",
+    "question": "Analyze the pseudocode snippet:\n1 for count = 5 downto 3\n2 PRINT(count)\n3 endfor\nWhat is the expected sequence of printed values?",
+    "a": "5, 4, 3, 2, 1",
+    "b": "5, 4, 3",
+    "c": "3, 4, 5",
+    "d": "5, 4",
+    "correct": "b"
+  },
+  {
+    "id": "q13",
+    "question": "What is the result of evaluating the Python expression: `7 // 2`?",
+    "a": "3.5",
+    "b": "3",
+    "c": "4",
+    "d": "1",
+    "correct": "b"
+  },
+  {
+    "id": "q14",
+    "question": "In Python's mixed-mode arithmetic, what is the resulting data type if an integer and a float are added together?",
+    "a": "int",
+    "b": "float",
+    "c": "complex",
+    "d": "bool",
+    "correct": "b"
+  },
+  {
+    "id": "q15",
+    "question": "According to Python precedence rules, which of the following operators has the highest priority?",
+    "a": "Addition (+)",
+    "b": "Multiplication (*)",
+    "c": "Exponentiation (**)",
+    "d": "Parenthesis ()",
+    "correct": "d"
+  },
+  {
+    "id": "q16",
+    "question": "Evaluate the following Python expression: `3 + 4 * 2`",
+    "a": "14",
+    "b": "11",
+    "c": "24",
+    "d": "10",
+    "correct": "b"
+  },
+  {
+    "id": "q17",
+    "question": "What is a key difference between a 'while' loop and a 'repeat-until' loop as defined in standard pseudocode?",
+    "a": "A 'while' loop is used for definite iteration, whereas 'repeat-until' is for indefinite iteration.",
+    "b": "A 'while' loop tests the condition at the end, while 'repeat-until' tests it at the beginning.",
+    "c": "A 'repeat-until' loop executes its body at least once because the condition is tested at the end.",
+    "d": "A 'repeat-until' loop continues executing as long as the condition evaluates to TRUE.",
+    "correct": "c"
+  },
+  {
+    "id": "q18",
+    "question": "In Python, multiple assignments can be made in a single statement. If `a, b, c = 1, 2.5, \"ram\"`, what is the value and data type of `b`?",
+    "a": "1, int",
+    "b": "2.5, float",
+    "c": "\"ram\", string",
+    "d": "An error occurs because types cannot be mixed.",
+    "correct": "b"
+  },
+  {
+    "id": "q19",
+    "question": "How does the Python function `int(3.7)` convert the floating-point number to an integer?",
+    "a": "It rounds up to 4.",
+    "b": "It rounds to the nearest even number, which is 4.",
+    "c": "It truncates the fractional part, resulting in 3.",
+    "d": "It raises a TypeError.",
+    "correct": "c"
+  },
+  {
+    "id": "q20",
+    "question": "What does chained comparison `x < y <= z` mean in Python?",
+    "a": "It evaluates `x < y` first, converts the boolean result to an integer, and compares it to `z`.",
+    "b": "It checks if `x` is less than `y`, and if `y` is less than or equal to `z`.",
+    "c": "It evaluates `y <= z` first, and compares the boolean result to `x`.",
+    "d": "It is invalid syntax in Python.",
+    "correct": "b"
+  },
+  {
+    "id": "q21",
+    "question": "Evaluate the following Python expression with right-to-left associativity: `2 ** 3 ** 2`",
+    "a": "64",
+    "b": "512",
+    "c": "256",
+    "d": "128",
+    "correct": "b"
+  },
+  {
+    "id": "q22",
+    "question": "Evaluate the following Python expression containing a unary minus operator: `-3 ** 2`",
+    "a": "9",
+    "b": "-9",
+    "c": "6",
+    "d": "-6",
+    "correct": "b"
+  },
+  {
+    "id": "q23",
+    "question": "Analyze the following Python compound assignment execution:\na = 10\na //= 3\nWhat is the final value of variable 'a'?",
+    "a": "3.33",
+    "b": "3",
+    "c": "1",
+    "d": "30",
+    "correct": "b"
+  },
+  {
+    "id": "q24",
+    "question": "What type of error is generated when the Python interpreter attempts to execute the expression: `5 + '3'`?",
+    "a": "SyntaxError",
+    "b": "NameError",
+    "c": "TypeError",
+    "d": "ZeroDivisionError",
+    "correct": "c"
+  },
+  {
+    "id": "q25",
+    "question": "Trace the pseudocode algorithm logic intended to swap two numbers without a temporary variable:\n1 a = a + b\n2 b = a - b\n3 a = a - b\nIf a = 10 and b = 5 initially, what is the value of 'b' after line 2 executes?",
+    "a": "5",
+    "b": "10",
+    "c": "15",
+    "d": "0",
+    "correct": "b"
+  },
+  {
+    "id": "q26",
+    "question": "Trace the execution of this repeat-until loop:\n1 sum = 0\n2 count = 0\n3 repeat\n4 sum = sum + count\n5 count = count + 1\n6 until (count == 3)\nWhat is the final value of 'sum' when the loop exits?",
+    "a": "3",
+    "b": "6",
+    "c": "2",
+    "d": "5",
+    "correct": "a"
+  },
+  {
+    "id": "q27",
+    "question": "What type of error is raised if a programmer writes `print x` instead of `print(x)` in Python 3?",
+    "a": "NameError",
+    "b": "IndentationError",
+    "c": "SyntaxError",
+    "d": "SemanticError",
+    "correct": "c"
+  },
+  {
+    "id": "q28",
+    "question": "Analyze the following case structure pseudocode:\ncaseof (code)\ncase 'A': PRINT(\"Alpha\")\nbreak\ncase 'B': PRINT(\"Beta\")\ndefault: PRINT(\"Gamma\")\nendcase\nIf the break statement is omitted after PRINT(\"Alpha\") and code = 'A', what happens structurally in most standard implementations described?",
+    "a": "It prints \"Alpha\" and exits the structure.",
+    "b": "It prints \"Alpha\" and then evaluates the condition for 'B'.",
+    "c": "Execution continues into subsequent blocks printing \"Beta\" and \"Gamma\".",
+    "d": "It throws a syntax error.",
+    "correct": "c"
+  },
+  {
+    "id": "q29",
+    "question": "Evaluate the following Python expression: `(3 + 4) * 2`",
+    "a": "11",
+    "b": "14",
+    "c": "24",
+    "d": "10",
+    "correct": "b"
+  },
+  {
+    "id": "q30",
+    "question": "In pseudocode algorithm design, if an array 'count' is updated inside a loop defined as `for var = 10 downto 1 by 2`, what is the exact sequence of values taken by 'var'?",
+    "a": "10, 8, 6, 4, 2",
+    "b": "10, 9, 8, 7, 6, 5, 4, 3, 2, 1",
+    "c": "10, 8, 6, 4, 2, 0",
+    "d": "2, 4, 6, 8, 10",
+    "correct": "a"
+  }
+]
