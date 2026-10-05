@@ -180,28 +180,48 @@
     const PENALTY = 0.25; // Adjust this value to change the deduction amount (e.g., 0.5 or 0.33)
 
     function submitAnswerAndProceed() {
+
         clearInterval(timerInterval); 
+
         
+
         const currentQ = questions[currentQuestionIndex];
+
         let isCorrect = 0;
 
+
+
         if (selectedAnswer !== null) {
+
             if (selectedAnswer === currentQ.correct) {
-                score += 1;
+
+                score++;
+
                 isCorrect = 1;
-            } else {
-                score -= PENALTY; // Deduct points for actively guessing wrong
+
             }
+
         }
+
         
-        // Record the 1 or 0 against the unique question ID for the Google Sheets Dashboard
+
+        // Record the 1 or 0 against the unique question ID
+
         if (currentQ.id) {
+
             itemScorecard[currentQ.id] = isCorrect;
+
         }
+
         
+
         currentQuestionIndex++;
+
         loadQuestion();
-    }
+
+    } 
+
+
     function finishQuiz() {
         document.getElementById('quiz-screen').classList.add('hidden');
         document.getElementById('result-screen').classList.remove('hidden');
