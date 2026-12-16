@@ -85,6 +85,8 @@
     let questions = [];
     let currentQuestionIndex = 0;
     let score = 0;
+    let rightCount = 0;
+    let wrongCount = 0;
     let timerInterval;
     let studentData = {};
     let quizId = "unknown_quiz";
@@ -187,9 +189,11 @@
         if (selectedAnswer !== null) {
             if (selectedAnswer === currentQ.correct) {
                 score++;
+                rightCount++;
                 isCorrect = 1;
             } else {
                 score -= PENALTY; // Deducts penalty only if a wrong option was clicked
+                wrongCount++;
             }
         }
         
@@ -222,9 +226,17 @@
             mode: 'no-cors',
             body: JSON.stringify(payload)
         }).then(() => {
-            document.getElementById('final-message').innerText = `Your score of ${finalScore}/${questions.length} has been successfully submitted. You may close this window.`;
+            document.getElementById('final-message').innerHTML = 
+                `<strong>Right Answers:</strong> ${rightCount}<br>` +
+                `<strong>Wrong Answers:</strong> ${wrongCount}<br>` +
+                `<strong>Total Score:</strong> ${finalScore}/${questions.length}<br><br>` +
+                `Your score has been successfully submitted. You may close this window.`;
         }).catch(error => {
-            document.getElementById('final-message').innerText = `An error occurred while submitting. Please tell your instructor. Score: ${finalScore}/${questions.length}`;
+            document.getElementById('final-message').innerHTML = 
+                `An error occurred while submitting. Please tell your instructor.<br><br>` +
+                `<strong>Right Answers:</strong> ${rightCount}<br>` +
+                `<strong>Wrong Answers:</strong> ${wrongCount}<br>` +
+                `<strong>Total Score:</strong> ${finalScore}/${questions.length}`;
         });
     }
 
